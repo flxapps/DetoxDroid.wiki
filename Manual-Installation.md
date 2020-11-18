@@ -13,6 +13,8 @@ cd C:\path\to\detoxdroid
 platform-tools\adb.exe install -r app-release.apk
 platform-tools\adb.exe shell pm grant com.flx_apps.digitaldetox android.permission.WRITE_SECURE_SETTINGS
 ```
+This permission is mandatory for the grayscale feature to work and can only be granted from your computer via adb.
+
 
 ## If you are on Linux or MacOS
 4. Open a terminal and navigate to the folder:
@@ -24,3 +26,4 @@ cd ~/path/to/detoxdroid
 platform-tools/adb install -r app-release.apk
 platform-tools/adb shell pm grant com.flx_apps.digitaldetox android.permission.WRITE_SECURE_SETTINGS
 ```
+This permission is mandatory for the grayscale feature to work and can only be granted from your computer via adb.

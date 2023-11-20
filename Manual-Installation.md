@@ -12,7 +12,7 @@ cd C:\path\to\detoxdroid
 ```
 platform-tools\adb.exe install -r app-release.apk
 platform-tools\adb.exe shell pm grant com.flx_apps.digitaldetox android.permission.WRITE_SECURE_SETTINGS
-platform-tools\adb.exe shell dpm set-device-owner com.flx_apps.digitaldetox/.DetoxDroidDeviceAdminReceiver
+platform-tools\adb.exe shell dpm set-device-owner com.flx_apps.digitaldetox/.system_integration.DetoxDroidDeviceAdminReceiver
 ```
 These permissions are mandatory for the grayscale and deactivate apps features to work and can only be granted from your computer via adb.
 
@@ -26,6 +26,6 @@ cd ~/path/to/detoxdroid
 ```
 platform-tools/adb install -r app-release.apk
 platform-tools/adb shell pm grant com.flx_apps.digitaldetox android.permission.WRITE_SECURE_SETTINGS
-platform-tools/adb shell dpm set-device-owner com.flx_apps.digitaldetox/.DetoxDroidDeviceAdminReceiver
+platform-tools/adb shell dpm set-device-owner com.flx_apps.digitaldetox/.system_integration.DetoxDroidDeviceAdminReceiver
 ```
 These permissions are mandatory for the grayscale and deactivate apps features to work and can only be granted from your computer via adb.

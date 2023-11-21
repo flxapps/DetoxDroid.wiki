@@ -14,7 +14,7 @@ platform-tools\adb.exe install -r app-release.apk
 platform-tools\adb.exe shell pm grant com.flx_apps.digitaldetox android.permission.WRITE_SECURE_SETTINGS
 platform-tools\adb.exe shell dpm set-device-owner com.flx_apps.digitaldetox/.system_integration.DetoxDroidDeviceAdminReceiver
 ```
-These permissions are mandatory for the grayscale and deactivate apps features to work and can only be granted from your computer via adb.
+The "WRITE_SECURE_SETTINGS" permission is mandatory for the "Automatic Grayscale" feature. The "set-device-owner" permission is necessary, if you want DetoxDroid to be able to automatically deactivate apps. Both permissions can only be granted from your computer via adb.
 
 
 ## If you are on Linux or MacOS
@@ -28,4 +28,4 @@ platform-tools/adb install -r app-release.apk
 platform-tools/adb shell pm grant com.flx_apps.digitaldetox android.permission.WRITE_SECURE_SETTINGS
 platform-tools/adb shell dpm set-device-owner com.flx_apps.digitaldetox/.system_integration.DetoxDroidDeviceAdminReceiver
 ```
-These permissions are mandatory for the grayscale and deactivate apps features to work and can only be granted from your computer via adb.
+The "WRITE_SECURE_SETTINGS" permission is mandatory for the "Automatic Grayscale" feature. The "set-device-owner" permission is necessary, if you want DetoxDroid to be able to automatically deactivate apps. Both permissions can only be granted from your computer via adb.
